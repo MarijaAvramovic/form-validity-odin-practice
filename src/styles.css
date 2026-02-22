@@ -60,3 +60,18 @@ button:hover {
   transform: translateY(-2px);
   box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
 }
+input.invalid {
+  border: 2px solid #ff4d4d;
+  background-color: #ffe6e6;
+}
+
+input.valid {
+  border: 2px solid #4CAF50;
+  background-color: #e6ffe6;
+}
+
+.error {
+  color: #ff4d4d;
+  font-size: 12px;
+  min-height: 14px;
+}
