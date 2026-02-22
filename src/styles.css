@@ -1,77 +1,60 @@
 body {
-  margin: 0;
-  height: 100vh;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
   display: flex;
   justify-content: center;
-  align-items: center;
-  font-family: 'Segoe UI', sans-serif;
-
- 
-  background: linear-gradient(135deg, #667eea, #764ba2);
+  padding: 40px;
 }
 
 form {
   background: white;
-  padding: 30px 40px;
-  border-radius: 12px;
-  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
-  width: 320px;
+  padding: 25px;
+  border-radius: 8px;
+  width: 350px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.form-control {
+  margin-bottom: 15px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
 }
 
-label {
-  font-weight: 600;
-  color: #444;
-}
-
-input,
-select {
-  padding: 10px;
-  border-radius: 8px;
-  border: 1px solid #ccc;
+input {
+  padding: 8px;
   font-size: 14px;
-  transition: all 0.3s ease;
-}
-
-/* ✨ Focus effect */
-input:focus,
-select:focus {
-  outline: none;
-  border-color: #667eea;
-  box-shadow: 0 0 8px rgba(102, 126, 234, 0.4);
-}
-
-/* Optional submit button styling */
-button {
-  margin-top: 15px;
-  padding: 12px;
-  border: none;
-  border-radius: 8px;
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  color: white;
-  font-weight: bold;
-  cursor: pointer;
+  border: 2px solid #ccc;
+  border-radius: 4px;
   transition: 0.3s;
 }
 
-button:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
-}
+/* Red when invalid */
 input.invalid {
-  border: 2px solid #ff4d4d;
+  border-color: red;
   background-color: #ffe6e6;
 }
 
+/* Green when valid */
 input.valid {
-  border: 2px solid #4CAF50;
+  border-color: green;
   background-color: #e6ffe6;
 }
 
-.error {
-  color: #ff4d4d;
+.error-message {
+  color: red;
   font-size: 12px;
-  min-height: 14px;
+  height: 14px;
+  margin-top: 4px;
+}
+
+button {
+  padding: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#successMessage {
+  color: green;
+  margin-top: 15px;
+  font-weight: bold;
 }
